@@ -2,8 +2,8 @@
 Sistema e Tecnologia por Elas, programa nacional gratuito apoiado pelo CNPq e executado em parceria com universidades públicas brasileiras.Promovendo a capcitação de estudantes da educação básica em:Inteligência artificial,Computação em Nuvem,Jogos Sério e telessaúde,fomentando a equidade de gênero nas Ciências Exatas, Engenharias e Computação
 
 #+e nessa equipe temos as alunas:
-Giselle Brito dos Santos 
-Dariane Siqueira Paiva 
+Giselle Brito dos Santos ,
+Dariane Siqueira Paiva e
 Endriah Norror Gama Souza 
 
 E juntas temos honra de apresentar nosso projeto!!!!!✨🤗✨
